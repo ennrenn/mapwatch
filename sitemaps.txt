@@ -7,6 +7,7 @@
 # https://www.theknowledgeacademy.com/_public/sitemaps/sitemap_index.xml
 # https://www.globalknowledge.com/sitemap_index.xml
 # https://theapprenticeacademy.co.uk/sitemap_index.xml
+# https://paragonskills.co.uk/sitemap.xml
 
 https://www.qa.com/sitemapxml/
 https://www.multiverse.io/sitemap.xml
@@ -27,7 +28,6 @@ https://www.solent.ac.uk/sitemap.xml
 https://leepgroup.com/sitemap.xml
 https://www.balticapprenticeships.com/sitemap_index.xml
 https://makers.tech/sitemap.xml
-https://paragonskills.co.uk/sitemap.xml
 https://bpp.com/sitemap.xml
 https://firebrand.training/uk/sitemap.xml
 https://lyceum.education/sitemap.xml
