@@ -311,6 +311,6 @@
   ],
   "last_checked": "2026-11-28",
   "last_errors": [
-    "https://paragonskills.co.uk/sitemap.xml: could not download https://paragonskills.co.uk/sitemap.xml (HTTP Error 415: Unsupported Media Type)"
+    "https://paragonskills.co.uk/sitemap.xml: https://paragonskills.co.uk/sitemap.xml is not valid XML (mismatched tag: line 93, column 2)"
   ]
 }
