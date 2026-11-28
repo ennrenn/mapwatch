@@ -95,6 +95,16 @@ def collect(url, seen, depth=0):
     try:
         root = ET.fromstring(data)
     except ET.ParseError as error:
+        # Show in the run log what actually arrived, to help work out why it is not valid.
+        text = data.decode("utf-8", errors="replace")
+        lines = text.splitlines()
+        line_no = error.position[0] if getattr(error, "position", None) else 0
+        print(f"Details for {url}: received {len(data)} bytes in {len(lines)} lines")
+        print(f"  starts with {text[:80]!r}")
+        print(f"  ends with   {text[-80:]!r}")
+        if line_no:
+            for n in range(max(1, line_no - 2), min(len(lines), line_no) + 1):
+                print(f"  line {n}: {lines[n - 1][:200]!r}")
         raise RuntimeError(f"{url} is not valid XML ({error})") from error
 
     # Each <url> or <sitemap> element has one direct <loc> child. Looking only at
