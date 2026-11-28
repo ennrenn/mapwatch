@@ -3,7 +3,7 @@
     {
       "date": "2026-11-28",
       "file": "new_urls_2026-11-28.csv",
-      "added": 3,
+      "added": 4,
       "removed": 2,
       "sites": {
         "kaplan.co.uk": {
@@ -11,7 +11,7 @@
           "removed": 0
         },
         "firstintuition.co.uk": {
-          "added": 2,
+          "added": 3,
           "removed": 2
         }
       }
@@ -310,7 +310,5 @@
     }
   ],
   "last_checked": "2026-11-28",
-  "last_errors": [
-    "https://paragonskills.co.uk/sitemap.xml: https://paragonskills.co.uk/sitemap.xml is not valid XML (mismatched tag: line 93, column 2)"
-  ]
+  "last_errors": []
 }
