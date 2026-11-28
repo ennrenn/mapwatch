@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Weekly sitemap watcher.
+"""Daily sitemap watcher.
 
 Reads the sitemap addresses listed in sitemaps.txt, collects every page URL
 (<loc>) in each one, and compares the result with the copy saved last time.
@@ -13,9 +13,11 @@ import csv
 import gzip
 import io
 import json
+import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -28,7 +30,11 @@ SNAP_DIR = ROOT / "snapshots"
 OUT_DIR = ROOT / "docs" / "deltas"
 MANIFEST = OUT_DIR / "manifest.json"
 
-USER_AGENT = "Mozilla/5.0 (compatible; sitemap-watch/1.0)"
+# Says honestly what is asking. On GitHub it includes the repository address, which
+# lets a site owner recognise the requests and allow them if they wish.
+_REPO = os.environ.get("GITHUB_REPOSITORY")
+USER_AGENT = "Mozilla/5.0 (compatible; sitemap-watch/1.0" + (f"; +https://github.com/{_REPO}" if _REPO else "") + ")"
+RETRY_WAITS = (5, 20, 60)      # seconds to wait before each retry
 MAX_BYTES = 100 * 1024 * 1024  # refuse anything bigger than this
 MAX_DEPTH = 3                  # how many levels of sitemap index to follow
 PAUSE = 0.5                    # seconds between requests to the same site
@@ -55,13 +61,18 @@ def slugify(url):
 
 
 def fetch(url):
-    """Download a URL, retrying a few times. Unzips .gz content automatically."""
+    """Download a URL. Unzips .gz content automatically.
+
+    Temporary faults (server errors, timeouts, dropped connections, rate limits)
+    are retried after a pause. A refusal such as 403 or 404 is not retried, because
+    asking again will not change the answer.
+    """
     last_error = None
-    for attempt in range(3):
+    for attempt in range(len(RETRY_WAITS) + 1):
         try:
             req = urllib.request.Request(
                 url,
-                headers={"User-Agent": USER_AGENT, "Accept": "application/xml,text/xml,*/*"},
+                headers={"User-Agent": USER_AGENT, "Accept": "*/*"},
             )
             with urllib.request.urlopen(req, timeout=60) as response:
                 data = response.read(MAX_BYTES + 1)
@@ -73,9 +84,14 @@ def fetch(url):
                 if len(data) > MAX_BYTES:
                     raise ValueError("unzipped file is larger than the size limit")
             return data
+        except urllib.error.HTTPError as error:
+            last_error = error
+            if error.code < 500 and error.code not in (408, 429):
+                break  # a refusal, so do not keep asking
         except Exception as error:  # noqa: BLE001 - report whatever went wrong
             last_error = error
-            time.sleep(2 * (attempt + 1))
+        if attempt < len(RETRY_WAITS):
+            time.sleep(RETRY_WAITS[attempt])
     raise RuntimeError(f"could not download {url} ({last_error})")
 
 
@@ -149,12 +165,15 @@ def update_manifest(today, filename, rows, errors):
 
 
 def main():
-    today = datetime.now(timezone.utc).date().isoformat()
+    # The workflow sets SITEMAP_DATE for scheduled runs, so a run that starts late
+    # is still filed under the day it was scheduled for.
+    today = os.environ.get("SITEMAP_DATE") or datetime.now(timezone.utc).date().isoformat()
     SNAP_DIR.mkdir(exist_ok=True)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
 
     rows, errors = [], []
-    for sitemap in read_list():
+    sitemaps = read_list()
+    for sitemap in sitemaps:
         snapshot = SNAP_DIR / f"{slugify(sitemap)}.txt"
         site = site_name(sitemap)
         try:
@@ -164,8 +183,8 @@ def main():
         except Exception as error:  # noqa: BLE001
             message = f"{sitemap}: {error}"
             errors.append(message)
-            print(f"::error::{message}")
-            continue  # keep last week's copy untouched
+            print(f"::warning::{message}")
+            continue  # keep the last saved copy untouched
 
         if snapshot.exists():
             previous = set(snapshot.read_text(encoding="utf-8").splitlines()) - {""}
@@ -196,8 +215,9 @@ def main():
 
     update_manifest(today, filename, rows, errors)
 
-    # A non-zero exit makes GitHub mark the run as failed and email you.
-    return 1 if errors else 0
+    # One unreadable sitemap is reported (warning in the run log, banner on the web
+    # page) without failing the whole run. The run only fails if every sitemap failed.
+    return 1 if errors and len(errors) == len(sitemaps) else 0
 
 
 if __name__ == "__main__":
