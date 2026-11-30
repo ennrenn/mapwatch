@@ -28,7 +28,7 @@ SNAP_DIR = ROOT / "snapshots"
 OUT_DIR = ROOT / "docs" / "deltas"
 MANIFEST = OUT_DIR / "manifest.json"
 
-USER_AGENT = "Mozilla/5.0 (compatible; librewolf/1.0)"
+USER_AGENT = "Mozilla/5.0 (compatible; sitemap-watch/1.0)"
 MAX_BYTES = 100 * 1024 * 1024  # refuse anything bigger than this
 MAX_DEPTH = 3                  # how many levels of sitemap index to follow
 PAUSE = 0.5                    # seconds between requests to the same site
@@ -61,7 +61,7 @@ def fetch(url):
         try:
             req = urllib.request.Request(
                 url,
-                headers={"User-Agent": USER_AGENT, "Accept": "*/*"},
+                headers={"User-Agent": USER_AGENT, "Accept": "application/xml,text/xml,*/*"},
             )
             with urllib.request.urlopen(req, timeout=60) as response:
                 data = response.read(MAX_BYTES + 1)
@@ -95,16 +95,6 @@ def collect(url, seen, depth=0):
     try:
         root = ET.fromstring(data)
     except ET.ParseError as error:
-        # Show in the run log what actually arrived, to help work out why it is not valid.
-        text = data.decode("utf-8", errors="replace")
-        lines = text.splitlines()
-        line_no = error.position[0] if getattr(error, "position", None) else 0
-        print(f"Details for {url}: received {len(data)} bytes in {len(lines)} lines")
-        print(f"  starts with {text[:80]!r}")
-        print(f"  ends with   {text[-80:]!r}")
-        if line_no:
-            for n in range(max(1, line_no - 2), min(len(lines), line_no) + 1):
-                print(f"  line {n}: {lines[n - 1][:200]!r}")
         raise RuntimeError(f"{url} is not valid XML ({error})") from error
 
     # Each <url> or <sitemap> element has one direct <loc> child. Looking only at
