@@ -28,7 +28,7 @@ SNAP_DIR = ROOT / "snapshots"
 OUT_DIR = ROOT / "docs" / "deltas"
 MANIFEST = OUT_DIR / "manifest.json"
 
-USER_AGENT = "Mozilla/5.0 (compatible; sitemap-watch/1.0)"
+USER_AGENT = "Mozilla/5.0 (compatible; librewolf/1.0)"
 MAX_BYTES = 100 * 1024 * 1024  # refuse anything bigger than this
 MAX_DEPTH = 3                  # how many levels of sitemap index to follow
 PAUSE = 0.5                    # seconds between requests to the same site
