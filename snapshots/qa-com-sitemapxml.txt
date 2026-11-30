@@ -1197,7 +1197,6 @@ https://www.qa.com/course-catalogue/courses/delegate-work-with-ai-mab6008/
 https://www.qa.com/course-catalogue/courses/delivering-products-using-azure-devops-and-scrum-qadpads/
 https://www.qa.com/course-catalogue/courses/deploy-and-administer-linux-virtual-machines-on-azure-maz1007/
 https://www.qa.com/course-catalogue/courses/deploy-and-configure-azure-monitor-applied-skills-workshop-maz1004/
-https://www.qa.com/course-catalogue/courses/deploy-and-manage-azure-arc-enabled-servers-applied-skills-workshop-maz1010/
 https://www.qa.com/course-catalogue/courses/deploy-cloud-native-apps-using-azure-container-apps-applied-skills-workshop-maz2003/
 https://www.qa.com/course-catalogue/courses/design-and-build-integrated-ai-agent-solutions-in-copilot-studio-mab620/
 https://www.qa.com/course-catalogue/courses/design-and-implement-microsoft-azure-network-solutions-az-700-maz700/

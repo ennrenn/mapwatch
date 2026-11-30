@@ -1,6 +1,22 @@
 {
   "runs": [
     {
+      "date": "2026-11-30",
+      "file": "new_urls_2026-11-30.csv",
+      "added": 0,
+      "removed": 2,
+      "sites": {
+        "qa.com": {
+          "added": 0,
+          "removed": 1
+        },
+        "staysharp.global": {
+          "added": 0,
+          "removed": 1
+        }
+      }
+    },
+    {
       "date": "2026-11-28",
       "file": "new_urls_2026-11-28.csv",
       "added": 4,
