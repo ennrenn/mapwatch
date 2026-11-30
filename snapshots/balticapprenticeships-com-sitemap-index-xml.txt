@@ -263,7 +263,6 @@ https://www.balticapprenticeships.com/blog/programme-category/data-business-insi
 https://www.balticapprenticeships.com/blog/programme-category/ict-support-technician-level-3/
 https://www.balticapprenticeships.com/blog/programme-category/infrastructure-and-security-engineer-level-4/
 https://www.balticapprenticeships.com/blog/programme-category/modern-marketing-professional-level-3/
-https://www.balticapprenticeships.com/blog/programme-category/multi-channel-marketer-level-3/
 https://www.balticapprenticeships.com/blog/programme-category/software-developer-level-4/
 https://www.balticapprenticeships.com/blog/recruit-an-apprentice-a-step-by-step-guide/
 https://www.balticapprenticeships.com/blog/resources-to-improve-your-chances-when-applying-for-a-data-analyst-apprenticeship/
@@ -683,7 +682,6 @@ https://www.balticapprenticeships.com/thank-you-for-your-application/
 https://www.balticapprenticeships.com/tickets-checkout/
 https://www.balticapprenticeships.com/tickets-order/
 https://www.balticapprenticeships.com/vacancies/
-https://www.balticapprenticeships.com/vacancy/j-014599/
 https://www.balticapprenticeships.com/vacancy/j-014616/
 https://www.balticapprenticeships.com/vacancy/j-014655/
 https://www.balticapprenticeships.com/vacancy/j-014670/
@@ -700,6 +698,7 @@ https://www.balticapprenticeships.com/vacancy/j-014792/
 https://www.balticapprenticeships.com/vacancy/j-014794/
 https://www.balticapprenticeships.com/vacancy/j-014795/
 https://www.balticapprenticeships.com/vacancy/j-014796/
+https://www.balticapprenticeships.com/vacancy/j-014804/
 https://www.balticapprenticeships.com/vacancy/j-014811/
 https://www.balticapprenticeships.com/vacancy/j-014816/
 https://www.balticapprenticeships.com/vacancy/j-014822/

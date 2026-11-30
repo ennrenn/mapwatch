@@ -1493,6 +1493,7 @@ https://www.qa.com/course-catalogue/courses/introduction-to-the-junos-operating-
 https://www.qa.com/course-catalogue/courses/investigating-crypto-currencies-qacryptoi/
 https://www.qa.com/course-catalogue/courses/ip-security-foundation-for-engineers-tpipse/
 https://www.qa.com/course-catalogue/courses/isaca-cism-exam-prep-cismxprep/
+https://www.qa.com/course-catalogue/courses/isaca-cobit-7-foundation-cobit7f/
 https://www.qa.com/course-catalogue/courses/isaiec-62443-lead-implementer-qa62443li/
 https://www.qa.com/course-catalogue/courses/isc2-certified-cloud-security-professional-ccsp/
 https://www.qa.com/course-catalogue/courses/isc2-certified-in-cybersecurity-certcyb/

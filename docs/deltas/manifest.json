@@ -3,11 +3,11 @@
     {
       "date": "2026-11-30",
       "file": "new_urls_2026-11-30.csv",
-      "added": 10,
-      "removed": 13,
+      "added": 14,
+      "removed": 34,
       "sites": {
         "qa.com": {
-          "added": 7,
+          "added": 8,
           "removed": 11
         },
         "staysharp.global": {
@@ -23,12 +23,20 @@
           "removed": 0
         },
         "balticapprenticeships.com": {
-          "added": 1,
-          "removed": 0
+          "added": 2,
+          "removed": 2
         },
         "bpp.com": {
           "added": 0,
           "removed": 1
+        },
+        "law.ac.uk": {
+          "added": 2,
+          "removed": 0
+        },
+        "mmu.ac.uk": {
+          "added": 0,
+          "removed": 19
         }
       }
     },
