@@ -3,12 +3,12 @@
     {
       "date": "2026-11-30",
       "file": "new_urls_2026-11-30.csv",
-      "added": 0,
-      "removed": 2,
+      "added": 7,
+      "removed": 12,
       "sites": {
         "qa.com": {
-          "added": 0,
-          "removed": 1
+          "added": 7,
+          "removed": 11
         },
         "staysharp.global": {
           "added": 0,
