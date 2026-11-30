@@ -3,14 +3,30 @@
     {
       "date": "2026-11-30",
       "file": "new_urls_2026-11-30.csv",
-      "added": 7,
-      "removed": 12,
+      "added": 10,
+      "removed": 13,
       "sites": {
         "qa.com": {
           "added": 7,
           "removed": 11
         },
         "staysharp.global": {
+          "added": 0,
+          "removed": 1
+        },
+        "barbri.com": {
+          "added": 1,
+          "removed": 0
+        },
+        "solent.ac.uk": {
+          "added": 1,
+          "removed": 0
+        },
+        "balticapprenticeships.com": {
+          "added": 1,
+          "removed": 0
+        },
+        "bpp.com": {
           "added": 0,
           "removed": 1
         }
