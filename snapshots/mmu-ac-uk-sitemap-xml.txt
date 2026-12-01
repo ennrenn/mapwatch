@@ -677,7 +677,7 @@ https://mmu.ac.uk/accommodation/chandos-house-private-partner
 https://mmu.ac.uk/accommodation/current-students
 https://mmu.ac.uk/accommodation/mill-point-private-partner
 https://mmu.ac.uk/ad-1760-z-listing
-https://mmu.ac.uk/ai-and-automation-practitioner
+https://mmu.ac.uk/ai-and-automation-practitioner-employer-resources-page
 https://mmu.ac.uk/alumni
 https://mmu.ac.uk/alumni/benefits-and-discounts
 https://mmu.ac.uk/alumni/benefits/certificates
@@ -1129,7 +1129,6 @@ https://mmu.ac.uk/digitalportfolio/ba-illustration-with-animation
 https://mmu.ac.uk/digitalportfolio/ba-interior-design
 https://mmu.ac.uk/digitalportfolio/ba-international-fashion-design
 https://mmu.ac.uk/digitalportfolio/ba-photography
-https://mmu.ac.uk/digitalportfolio/ba-product-design
 https://mmu.ac.uk/digitalportfolio/international-design-top-up
 https://mmu.ac.uk/direct-application-service-has-moved
 https://mmu.ac.uk/drupal-dev/about-us/200-years/science-and-health

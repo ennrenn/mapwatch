@@ -5428,6 +5428,7 @@ https://www.barbri.com/global-legal-qualifications
 https://www.barbri.com/global-qualifications/sqe-dual-qualification
 https://www.barbri.com/law-firms-organizations-programs
 https://www.barbri.com/law-firms-organizations/cle
+https://www.barbri.com/law-firms-organizations/cpe
 https://www.barbri.com/law-firms-organizations/custom-elearning-development
 https://www.barbri.com/law-firms-organizations/qualification-and-early-career-development
 https://www.barbri.com/law-firms-organizations/specialization-and-advanced-practice
@@ -5946,6 +5947,7 @@ https://www.barbri.com/resources/esg-how-dual-qualification-sets-you-apart
 https://www.barbri.com/resources/essay-self-assessment-a-key-to-bar-exam-success
 https://www.barbri.com/resources/essential-career-milestones-every-lawyer-should-plan-for
 https://www.barbri.com/resources/essential-law-school-casebooks-every-student-should-know
+https://www.barbri.com/resources/essential-negotiation-tips-for-new-attorneys
 https://www.barbri.com/resources/excelling-in-law-school-with-barbri
 https://www.barbri.com/resources/expert-interview-dennis-kennedy-and-the-generational-ai-education-mismatch
 https://www.barbri.com/resources/expert-interview-kayla-broom-and-the-role-of-professional-development-in-newer-lawyers-success

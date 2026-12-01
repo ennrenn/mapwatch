@@ -3,36 +3,44 @@
     {
       "date": "2026-12-01",
       "file": "new_urls_2026-12-01.csv",
-      "added": 8,
-      "removed": 4,
+      "added": 20,
+      "removed": 7,
       "sites": {
         "kaplan.co.uk": {
           "added": 1,
           "removed": 0
         },
         "barbri.com": {
-          "added": 2,
+          "added": 4,
           "removed": 0
         },
         "firstintuition.co.uk": {
-          "added": 2,
-          "removed": 2
+          "added": 3,
+          "removed": 3
         },
         "solent.ac.uk": {
           "added": 1,
           "removed": 0
         },
         "balticapprenticeships.com": {
-          "added": 1,
+          "added": 3,
           "removed": 0
         },
         "qa.com": {
-          "added": 0,
+          "added": 4,
           "removed": 2
         },
         "multiverse.io": {
           "added": 1,
           "removed": 0
+        },
+        "corndel.com": {
+          "added": 2,
+          "removed": 0
+        },
+        "mmu.ac.uk": {
+          "added": 1,
+          "removed": 2
         }
       }
     },
