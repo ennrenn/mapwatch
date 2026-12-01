@@ -1484,8 +1484,6 @@ https://www.qa.com/course-catalogue/courses/introduction-to-ms-365-loop-qaloop/
 https://www.qa.com/course-catalogue/courses/introduction-to-networking-qaintnet/
 https://www.qa.com/course-catalogue/courses/introduction-to-red-hat-jboss-enterprise-application-platform-8-ad258ls-ad258ls/
 https://www.qa.com/course-catalogue/courses/introduction-to-risk-based-tprb/
-https://www.qa.com/course-catalogue/courses/introduction-to-sales-in-dynamics-365-mab6003/
-https://www.qa.com/course-catalogue/courses/introduction-to-service-in-dynamics-365-mab6004/
 https://www.qa.com/course-catalogue/courses/introduction-to-supply-chain-management-in-dynamics-365-mab6005/
 https://www.qa.com/course-catalogue/courses/introduction-to-test-automation-tpia/
 https://www.qa.com/course-catalogue/courses/introduction-to-test-engineering-tpie/
