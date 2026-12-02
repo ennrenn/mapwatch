@@ -112,6 +112,7 @@ https://kaplan.co.uk/apprenticeships/programmes/accountancy-tax/professional-acc
 https://kaplan.co.uk/apprenticeships/programmes/accountancy-tax/professional-taxation-technician-level-4
 https://kaplan.co.uk/apprenticeships/programmes/accountancy-tax/senior-credit-controller-level-3
 https://kaplan.co.uk/apprenticeships/programmes/accountancy-tax/tax-apprenticeships
+https://kaplan.co.uk/apprenticeships/programmes/accountancy-tax/taxation-professional-level-7
 https://kaplan.co.uk/apprenticeships/programmes/banking-financial-services
 https://kaplan.co.uk/apprenticeships/programmes/banking-financial-services/compliance-risk-officer-level-3
 https://kaplan.co.uk/apprenticeships/programmes/banking-financial-services/senior-compliance-risk-specialist-level-6
@@ -275,6 +276,7 @@ https://kaplan.co.uk/blog/careers/which-apprenticeships-lead-to-the-highest-payi
 https://kaplan.co.uk/blog/careers/which-qualification-should-i-study-for-my-career-goals
 https://kaplan.co.uk/blog/careers/which-qualifications-help-you-earn-a-fund-accountant-s-salary
 https://kaplan.co.uk/blog/careers/why-accountancy-continues-to-be-important
+https://kaplan.co.uk/blog/careers/why-ask-for-employer-study-support
 https://kaplan.co.uk/blog/careers/why-career-ladders-are-dead-flexible-career-paths
 https://kaplan.co.uk/blog/careers/why-should-i-work-in-audit
 https://kaplan.co.uk/blog/careers/would-you-fit-in-with-dunder-mifflins-accounting-department
@@ -287,6 +289,7 @@ https://kaplan.co.uk/blog/digital-skills/ai-capability-ownership
 https://kaplan.co.uk/blog/digital-skills/ai-confidence-vs-capability
 https://kaplan.co.uk/blog/digital-skills/ai-in-finance
 https://kaplan.co.uk/blog/digital-skills/are-businesses-investing-enough-in-ai-training
+https://kaplan.co.uk/blog/digital-skills/benefits-of-ai-upskilling
 https://kaplan.co.uk/blog/digital-skills/building-ai-capability
 https://kaplan.co.uk/blog/digital-skills/choosing-the-right-ai-apprenticeship-for-your-team
 https://kaplan.co.uk/blog/digital-skills/commercial-cost-ai-skills-gap
