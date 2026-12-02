@@ -3,12 +3,12 @@
     {
       "date": "2026-12-02",
       "file": "new_urls_2026-12-02.csv",
-      "added": 31,
-      "removed": 1,
+      "added": 1809,
+      "removed": 1781,
       "sites": {
         "kaplan.co.uk": {
-          "added": 3,
-          "removed": 0
+          "added": 1781,
+          "removed": 1778
         },
         "barbri.com": {
           "added": 11,
@@ -21,6 +21,14 @@
         "leepgroup.com": {
           "added": 1,
           "removed": 0
+        },
+        "firstintuition.co.uk": {
+          "added": 0,
+          "removed": 1
+        },
+        "balticapprenticeships.com": {
+          "added": 0,
+          "removed": 1
         }
       }
     },
