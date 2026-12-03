@@ -3,7 +3,7 @@
     {
       "date": "2026-12-03",
       "file": "new_urls_2026-12-03.csv",
-      "added": 1792,
+      "added": 1795,
       "removed": 1784,
       "sites": {
         "kaplan.co.uk": {
@@ -11,7 +11,7 @@
           "removed": 1778
         },
         "firstintuition.co.uk": {
-          "added": 0,
+          "added": 2,
           "removed": 2
         },
         "barbri.com": {
@@ -33,6 +33,10 @@
         "eagle-education.co.uk": {
           "added": 5,
           "removed": 2
+        },
+        "solent.ac.uk": {
+          "added": 1,
+          "removed": 0
         }
       }
     },
