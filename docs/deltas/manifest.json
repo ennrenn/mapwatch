@@ -3,8 +3,8 @@
     {
       "date": "2026-12-03",
       "file": "new_urls_2026-12-03.csv",
-      "added": 1795,
-      "removed": 1784,
+      "added": 1808,
+      "removed": 1794,
       "sites": {
         "kaplan.co.uk": {
           "added": 1778,
@@ -31,11 +31,23 @@
           "removed": 0
         },
         "eagle-education.co.uk": {
-          "added": 5,
-          "removed": 2
+          "added": 7,
+          "removed": 7
         },
         "solent.ac.uk": {
-          "added": 1,
+          "added": 2,
+          "removed": 0
+        },
+        "qa.com": {
+          "added": 3,
+          "removed": 3
+        },
+        "balticapprenticeships.com": {
+          "added": 3,
+          "removed": 2
+        },
+        "firebrand.training": {
+          "added": 4,
           "removed": 0
         }
       }
