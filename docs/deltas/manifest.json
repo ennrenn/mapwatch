@@ -3,8 +3,8 @@
     {
       "date": "2026-12-03",
       "file": "new_urls_2026-12-03.csv",
-      "added": 1808,
-      "removed": 1794,
+      "added": 1816,
+      "removed": 1801,
       "sites": {
         "kaplan.co.uk": {
           "added": 1778,
@@ -12,10 +12,10 @@
         },
         "firstintuition.co.uk": {
           "added": 2,
-          "removed": 2
+          "removed": 4
         },
         "barbri.com": {
-          "added": 4,
+          "added": 7,
           "removed": 2
         },
         "cdn.arden.ac.uk": {
@@ -23,8 +23,8 @@
           "removed": 0
         },
         "mmu.ac.uk": {
-          "added": 2,
-          "removed": 0
+          "added": 7,
+          "removed": 3
         },
         "leepgroup.com": {
           "added": 1,
@@ -48,7 +48,7 @@
         },
         "firebrand.training": {
           "added": 4,
-          "removed": 0
+          "removed": 2
         }
       }
     },

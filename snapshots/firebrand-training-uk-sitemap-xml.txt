@@ -54,7 +54,6 @@ https://firebrand.training/uk/courses/agrc/certificate-in-esg-principles-and-sta
 https://firebrand.training/uk/courses/agrc/certificate-in-kyc-cdd-certification
 https://firebrand.training/uk/courses/agrc/certificate-in-risk-management-certification
 https://firebrand.training/uk/courses/agrc/certificate-in-sanctions-compliance-certification
-https://firebrand.training/uk/courses/ai-certs/ai-certs
 https://firebrand.training/uk/courses/amazon-aws
 https://firebrand.training/uk/courses/amazon-aws/agentic-ai-foundations
 https://firebrand.training/uk/courses/amazon-aws/big-data
@@ -125,7 +124,6 @@ https://firebrand.training/uk/courses/bcs/professional-certificate-in-advanced-r
 https://firebrand.training/uk/courses/bcs/professional-certificate-software-tester-certification
 https://firebrand.training/uk/courses/bcs/smart-products-robotics-automation-certification
 https://firebrand.training/uk/courses/bcs/systems-development-essentials-certification
-https://firebrand.training/uk/courses/black-friday
 https://firebrand.training/uk/courses/bpp/generative-ai-fundamentals
 https://firebrand.training/uk/courses/business
 https://firebrand.training/uk/courses/business-analysts
