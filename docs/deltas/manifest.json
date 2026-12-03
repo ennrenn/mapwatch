@@ -3,8 +3,8 @@
     {
       "date": "2026-12-03",
       "file": "new_urls_2026-12-03.csv",
-      "added": 1787,
-      "removed": 1782,
+      "added": 1792,
+      "removed": 1784,
       "sites": {
         "kaplan.co.uk": {
           "added": 1778,
@@ -29,6 +29,10 @@
         "leepgroup.com": {
           "added": 1,
           "removed": 0
+        },
+        "eagle-education.co.uk": {
+          "added": 5,
+          "removed": 2
         }
       }
     },
