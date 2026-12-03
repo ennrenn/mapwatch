@@ -1,6 +1,38 @@
 {
   "runs": [
     {
+      "date": "2026-12-03",
+      "file": "new_urls_2026-12-03.csv",
+      "added": 1787,
+      "removed": 1782,
+      "sites": {
+        "kaplan.co.uk": {
+          "added": 1778,
+          "removed": 1778
+        },
+        "firstintuition.co.uk": {
+          "added": 0,
+          "removed": 2
+        },
+        "barbri.com": {
+          "added": 4,
+          "removed": 2
+        },
+        "cdn.arden.ac.uk": {
+          "added": 2,
+          "removed": 0
+        },
+        "mmu.ac.uk": {
+          "added": 2,
+          "removed": 0
+        },
+        "leepgroup.com": {
+          "added": 1,
+          "removed": 0
+        }
+      }
+    },
+    {
       "date": "2026-12-02",
       "file": "new_urls_2026-12-02.csv",
       "added": 1827,
@@ -445,6 +477,6 @@
       }
     }
   ],
-  "last_checked": "2026-12-02",
+  "last_checked": "2026-12-03",
   "last_errors": []
 }
