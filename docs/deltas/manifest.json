@@ -3,7 +3,7 @@
     {
       "date": "2026-12-04",
       "file": "new_urls_2026-12-04.csv",
-      "added": 27,
+      "added": 38,
       "removed": 11,
       "sites": {
         "barbri.com": {
@@ -11,7 +11,7 @@
           "removed": 1
         },
         "mmu.ac.uk": {
-          "added": 11,
+          "added": 22,
           "removed": 2
         },
         "leepgroup.com": {
