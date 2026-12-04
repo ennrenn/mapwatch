@@ -1,6 +1,26 @@
 {
   "runs": [
     {
+      "date": "2026-12-04",
+      "file": "new_urls_2026-12-04.csv",
+      "added": 14,
+      "removed": 1,
+      "sites": {
+        "barbri.com": {
+          "added": 3,
+          "removed": 1
+        },
+        "mmu.ac.uk": {
+          "added": 10,
+          "removed": 0
+        },
+        "leepgroup.com": {
+          "added": 1,
+          "removed": 0
+        }
+      }
+    },
+    {
       "date": "2026-12-03",
       "file": "new_urls_2026-12-03.csv",
       "added": 1816,
@@ -497,6 +517,6 @@
       }
     }
   ],
-  "last_checked": "2026-12-03",
+  "last_checked": "2026-12-04",
   "last_errors": []
 }
