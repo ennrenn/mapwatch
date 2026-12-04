@@ -2955,9 +2955,9 @@ https://mmu.ac.uk/individual-profile/gentronix
 https://mmu.ac.uk/individual-profile/george
 https://mmu.ac.uk/individual-profile/george-bukhari
 https://mmu.ac.uk/individual-profile/george-charlton
-https://mmu.ac.uk/individual-profile/george-macgowan
 https://mmu.ac.uk/individual-profile/george-nesbit
 https://mmu.ac.uk/individual-profile/george-wilkins
+https://mmu.ac.uk/individual-profile/george-williams
 https://mmu.ac.uk/individual-profile/glyn-edwards
 https://mmu.ac.uk/individual-profile/glyn-potts-mbe-dl
 https://mmu.ac.uk/individual-profile/glynn-potts-mbe-dl
@@ -5191,7 +5191,6 @@ https://mmu.ac.uk/study/international/offer-holder-area
 https://mmu.ac.uk/study/international/offer-holder-area/kco-info
 https://mmu.ac.uk/study/international/offer-holder-area/unibuddy
 https://mmu.ac.uk/study/international/offer-holder-events
-https://mmu.ac.uk/study/international/offer-holder-webinars
 https://mmu.ac.uk/study/international/our-students
 https://mmu.ac.uk/study/international/registration/postcard/thankyou
 https://mmu.ac.uk/study/international/study-abroad
