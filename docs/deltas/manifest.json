@@ -1,6 +1,34 @@
 {
   "runs": [
     {
+      "date": "2026-12-05",
+      "file": "new_urls_2026-12-05.csv",
+      "added": 19,
+      "removed": 1,
+      "sites": {
+        "qa.com": {
+          "added": 0,
+          "removed": 1
+        },
+        "kaplan.co.uk": {
+          "added": 1,
+          "removed": 0
+        },
+        "barbri.com": {
+          "added": 4,
+          "removed": 0
+        },
+        "law.ac.uk": {
+          "added": 1,
+          "removed": 0
+        },
+        "cdn.arden.ac.uk": {
+          "added": 13,
+          "removed": 0
+        }
+      }
+    },
+    {
       "date": "2026-12-04",
       "file": "new_urls_2026-12-04.csv",
       "added": 38,
@@ -525,6 +553,6 @@
       }
     }
   ],
-  "last_checked": "2026-12-04",
+  "last_checked": "2026-12-05",
   "last_errors": []
 }
