@@ -553,6 +553,8 @@
       }
     }
   ],
-  "last_checked": "2026-12-06",
-  "last_errors": []
+  "last_checked": "2026-12-07",
+  "last_errors": [
+    "https://www.tolley.co.uk/sitemap.xml: could not download https://www.tolley.co.uk/sitemap.xml (HTTP Error 403: Forbidden)"
+  ]
 }
