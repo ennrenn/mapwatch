@@ -1,6 +1,26 @@
 {
   "runs": [
     {
+      "date": "2026-12-07",
+      "file": "new_urls_2026-12-07.csv",
+      "added": 2,
+      "removed": 2,
+      "sites": {
+        "kaplan.co.uk": {
+          "added": 1,
+          "removed": 0
+        },
+        "solent.ac.uk": {
+          "added": 0,
+          "removed": 2
+        },
+        "balticapprenticeships.com": {
+          "added": 1,
+          "removed": 0
+        }
+      }
+    },
+    {
       "date": "2026-12-05",
       "file": "new_urls_2026-12-05.csv",
       "added": 19,
@@ -554,7 +574,5 @@
     }
   ],
   "last_checked": "2026-12-07",
-  "last_errors": [
-    "https://www.tolley.co.uk/sitemap.xml: could not download https://www.tolley.co.uk/sitemap.xml (HTTP Error 403: Forbidden)"
-  ]
+  "last_errors": []
 }

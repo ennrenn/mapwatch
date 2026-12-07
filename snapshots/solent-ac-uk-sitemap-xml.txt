@@ -3101,7 +3101,6 @@ https://www.solent.ac.uk/staff/academic/ghadeer-aly
 https://www.solent.ac.uk/staff/academic/graeme-smith
 https://www.solent.ac.uk/staff/academic/graham-bond
 https://www.solent.ac.uk/staff/academic/greg-hall
-https://www.solent.ac.uk/staff/academic/greg-neil
 https://www.solent.ac.uk/staff/academic/guy-moreton
 https://www.solent.ac.uk/staff/academic/harjinder-virdee
 https://www.solent.ac.uk/staff/academic/harris-maidment
@@ -3195,7 +3194,6 @@ https://www.solent.ac.uk/staff/academic/mohamed-elmansy
 https://www.solent.ac.uk/staff/academic/mohammed-islam
 https://www.solent.ac.uk/staff/academic/monkiz-khasreen
 https://www.solent.ac.uk/staff/academic/naomi-bown
-https://www.solent.ac.uk/staff/academic/natasha-furnell
 https://www.solent.ac.uk/staff/academic/neil-brooming
 https://www.solent.ac.uk/staff/academic/neil-glasspool
 https://www.solent.ac.uk/staff/academic/nick-hampton
