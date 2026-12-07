@@ -3,19 +3,31 @@
     {
       "date": "2026-12-07",
       "file": "new_urls_2026-12-07.csv",
-      "added": 2,
-      "removed": 2,
+      "added": 13,
+      "removed": 72,
       "sites": {
         "kaplan.co.uk": {
           "added": 1,
           "removed": 0
         },
         "solent.ac.uk": {
-          "added": 0,
-          "removed": 2
+          "added": 4,
+          "removed": 69
         },
         "balticapprenticeships.com": {
           "added": 1,
+          "removed": 1
+        },
+        "qa.com": {
+          "added": 3,
+          "removed": 2
+        },
+        "multiverse.io": {
+          "added": 1,
+          "removed": 0
+        },
+        "barbri.com": {
+          "added": 3,
           "removed": 0
         }
       }
