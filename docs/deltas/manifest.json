@@ -4,7 +4,7 @@
       "date": "2026-12-08",
       "file": "new_urls_2026-12-08.csv",
       "added": 25,
-      "removed": 13,
+      "removed": 26,
       "sites": {
         "barbri.com": {
           "added": 5,
@@ -41,6 +41,10 @@
         "bpp.com": {
           "added": 2,
           "removed": 0
+        },
+        "cdn.arden.ac.uk": {
+          "added": 0,
+          "removed": 13
         }
       }
     },
