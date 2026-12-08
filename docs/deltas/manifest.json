@@ -3,11 +3,11 @@
     {
       "date": "2026-12-08",
       "file": "new_urls_2026-12-08.csv",
-      "added": 11,
-      "removed": 7,
+      "added": 25,
+      "removed": 13,
       "sites": {
         "barbri.com": {
-          "added": 3,
+          "added": 5,
           "removed": 0
         },
         "law.ac.uk": {
@@ -19,8 +19,28 @@
           "removed": 3
         },
         "balticapprenticeships.com": {
-          "added": 0,
-          "removed": 3
+          "added": 1,
+          "removed": 5
+        },
+        "qa.com": {
+          "added": 1,
+          "removed": 1
+        },
+        "corndel.com": {
+          "added": 2,
+          "removed": 0
+        },
+        "mmu.ac.uk": {
+          "added": 4,
+          "removed": 2
+        },
+        "solent.ac.uk": {
+          "added": 2,
+          "removed": 1
+        },
+        "bpp.com": {
+          "added": 2,
+          "removed": 0
         }
       }
     },
