@@ -3,8 +3,8 @@
     {
       "date": "2026-12-09",
       "file": "new_urls_2026-12-09.csv",
-      "added": 43,
-      "removed": 16,
+      "added": 54,
+      "removed": 17,
       "sites": {
         "qa.com": {
           "added": 7,
@@ -27,8 +27,8 @@
           "removed": 2
         },
         "mmu.ac.uk": {
-          "added": 7,
-          "removed": 2
+          "added": 18,
+          "removed": 3
         },
         "solent.ac.uk": {
           "added": 2,
