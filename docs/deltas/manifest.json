@@ -1,6 +1,50 @@
 {
   "runs": [
     {
+      "date": "2026-12-09",
+      "file": "new_urls_2026-12-09.csv",
+      "added": 43,
+      "removed": 16,
+      "sites": {
+        "qa.com": {
+          "added": 7,
+          "removed": 2
+        },
+        "corndel.com": {
+          "added": 3,
+          "removed": 0
+        },
+        "kaplan.co.uk": {
+          "added": 1,
+          "removed": 0
+        },
+        "firstintuition.co.uk": {
+          "added": 1,
+          "removed": 1
+        },
+        "barbri.com": {
+          "added": 14,
+          "removed": 2
+        },
+        "mmu.ac.uk": {
+          "added": 7,
+          "removed": 2
+        },
+        "solent.ac.uk": {
+          "added": 2,
+          "removed": 0
+        },
+        "leepgroup.com": {
+          "added": 4,
+          "removed": 3
+        },
+        "balticapprenticeships.com": {
+          "added": 4,
+          "removed": 6
+        }
+      }
+    },
+    {
       "date": "2026-12-08",
       "file": "new_urls_2026-12-08.csv",
       "added": 25,
@@ -633,6 +677,6 @@
       }
     }
   ],
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-09",
   "last_errors": []
 }
