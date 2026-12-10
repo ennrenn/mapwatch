@@ -1762,7 +1762,7 @@ https://www.barbri.com/course/professional-development/cle/due-diligence-in-heal
 https://www.barbri.com/course/professional-development/cle/due-diligence-in-healthcare-transactions-mitigating-risks_2025-11-11
 https://www.barbri.com/course/professional-development/cle/duty-to-mitigate-damages-in-employment-discrimination-and-te_2024-09-18
 https://www.barbri.com/course/professional-development/cle/duty-to-protect-from-thirdparty-harm-in-sexual-abuse-cases_2025-03-04
-https://www.barbri.com/course/professional-development/cle/ear-violations-and-bis-policy-shift-incentivized-selfdisclos_2023-09-27
+https://www.barbri.com/course/professional-development/cle/ear-violations-and-heightened-bis-enforcement-incentivized-s_2027-01-13
 https://www.barbri.com/course/professional-development/cle/early-case-assessments-in-employment-disputes-minimizing-ris_2016-05-24
 https://www.barbri.com/course/professional-development/cle/early-stages-of-a-commercial-loan-workout-prenegotiation-agr_2022-05-05
 https://www.barbri.com/course/professional-development/cle/earnouts-in-healthcare-transactions-bridging-the-valuation-g_2024-11-26
@@ -2761,6 +2761,7 @@ https://www.barbri.com/course/professional-development/cle/litigating-parental-a
 https://www.barbri.com/course/professional-development/cle/litigating-private-nuisance-claims-plaintiff-and-defense-str_2026-06-30
 https://www.barbri.com/course/professional-development/cle/litigating-professional-liability-claims-in-construction-pro_2018-12-20
 https://www.barbri.com/course/professional-development/cle/litigating-quiet-title-actions-key-considerations-and-strate_2024-02-08
+https://www.barbri.com/course/professional-development/cle/litigating-quiet-title-actions-key-considerations-and-strate_2027-03-03
 https://www.barbri.com/course/professional-development/cle/litigating-the-meaning-of-emojis-admitting-and-using-emoji-e_2025-07-08
 https://www.barbri.com/course/professional-development/cle/litigating-trucking-accident-injury-claims-theories-of-liabi_2023-07-26
 https://www.barbri.com/course/professional-development/cle/litigating-trucking-accident-injury-claims-theories-of-liabi_2024-08-28
@@ -5893,6 +5894,7 @@ https://www.barbri.com/resources/charting-a-new-pathway-for-human-capability-dev
 https://www.barbri.com/resources/cheating-on-the-lsat-part-i-a-short-history
 https://www.barbri.com/resources/cheating-on-the-lsat-part-ii-enforcement
 https://www.barbri.com/resources/civil-procedure-quick-tip-relation-back-of-amendments
+https://www.barbri.com/resources/cle-by-practice-area
 https://www.barbri.com/resources/cle-requirements-for-suspended-attorneys
 https://www.barbri.com/resources/cognitive-biases-in-test-reviews-when-smart-people-can-be-stupid
 https://www.barbri.com/resources/combating-imposter-syndrome-when-considering-law-school
@@ -5990,6 +5992,7 @@ https://www.barbri.com/resources/essay-self-assessment-a-key-to-bar-exam-success
 https://www.barbri.com/resources/essential-career-milestones-every-lawyer-should-plan-for
 https://www.barbri.com/resources/essential-law-school-casebooks-every-student-should-know
 https://www.barbri.com/resources/essential-negotiation-tips-for-new-attorneys
+https://www.barbri.com/resources/estate-planning-cle
 https://www.barbri.com/resources/excelling-in-law-school-with-barbri
 https://www.barbri.com/resources/expert-interview-dennis-kennedy-and-the-generational-ai-education-mismatch
 https://www.barbri.com/resources/expert-interview-kayla-broom-and-the-role-of-professional-development-in-newer-lawyers-success

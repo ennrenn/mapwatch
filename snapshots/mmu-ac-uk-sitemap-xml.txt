@@ -1121,6 +1121,7 @@ https://mmu.ac.uk/degree-apprenticeship-events
 https://mmu.ac.uk/department-nursing-test-2
 https://mmu.ac.uk/dhanish-being-first-generation-scholar
 https://mmu.ac.uk/digitalportfolio
+https://mmu.ac.uk/digitalportfolio/ba-acting
 https://mmu.ac.uk/digitalportfolio/ba-animation
 https://mmu.ac.uk/digitalportfolio/ba-fashion
 https://mmu.ac.uk/digitalportfolio/ba-fashion-art-direction
@@ -1140,6 +1141,7 @@ https://mmu.ac.uk/drupal_dev/PGR-fees
 https://mmu.ac.uk/drupal_dev/abi-homepage-test-page
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/about/cultural-resources/theatre
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre
+https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/alumni
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/contact-us
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/courses
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/future-flares-festival
@@ -1985,6 +1987,7 @@ https://mmu.ac.uk/hidden/individual-profile/emmanuella
 https://mmu.ac.uk/hidden/individual-profile/emmie-rose-eastwood
 https://mmu.ac.uk/hidden/individual-profile/enya-darby
 https://mmu.ac.uk/hidden/individual-profile/esther-lisk-carew
+https://mmu.ac.uk/hidden/individual-profile/esther-lisk-carew-0
 https://mmu.ac.uk/hidden/individual-profile/esther-rantzen-obe
 https://mmu.ac.uk/hidden/individual-profile/eva-karasaite
 https://mmu.ac.uk/hidden/individual-profile/eva-karasaite-0
@@ -3289,7 +3292,6 @@ https://mmu.ac.uk/individual-profile/naytanael-israel
 https://mmu.ac.uk/individual-profile/nejc-lisjak
 https://mmu.ac.uk/individual-profile/nestle
 https://mmu.ac.uk/individual-profile/niall-hay
-https://mmu.ac.uk/individual-profile/nick-holland
 https://mmu.ac.uk/individual-profile/nick-manifold
 https://mmu.ac.uk/individual-profile/nick-owen
 https://mmu.ac.uk/individual-profile/nick-read
@@ -4083,7 +4085,6 @@ https://mmu.ac.uk/llm-international-sports-law-and-governance-webinar
 https://mmu.ac.uk/manchester-met-matters-newsletter-archive
 https://mmu.ac.uk/manchester-metropolitan-university-homepage
 https://mmu.ac.uk/manchester-metropolitan-university-homepage-24-2-2025
-https://mmu.ac.uk/manchester-school-theatre-alumni
 https://mmu.ac.uk/manchester-school-theatre-elevator-festival
 https://mmu.ac.uk/maximise-employee-performance-business-services-copy
 https://mmu.ac.uk/mcrmettogether/dr-angelica-michelis-dr-emma-liggins

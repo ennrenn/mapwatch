@@ -3,24 +3,44 @@
     {
       "date": "2026-12-10",
       "file": "new_urls_2026-12-10.csv",
-      "added": 10,
-      "removed": 10,
+      "added": 35,
+      "removed": 25,
       "sites": {
         "kaplan.co.uk": {
           "added": 2,
           "removed": 1
         },
         "barbri.com": {
-          "added": 8,
-          "removed": 2
+          "added": 12,
+          "removed": 3
         },
         "cdn.arden.ac.uk": {
           "added": 0,
           "removed": 6
         },
         "balticapprenticeships.com": {
-          "added": 0,
+          "added": 2,
           "removed": 1
+        },
+        "qa.com": {
+          "added": 12,
+          "removed": 11
+        },
+        "mmu.ac.uk": {
+          "added": 3,
+          "removed": 2
+        },
+        "solent.ac.uk": {
+          "added": 1,
+          "removed": 0
+        },
+        "leepgroup.com": {
+          "added": 1,
+          "removed": 1
+        },
+        "makers.tech": {
+          "added": 2,
+          "removed": 0
         }
       }
     },
