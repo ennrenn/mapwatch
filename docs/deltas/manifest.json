@@ -4,7 +4,7 @@
       "date": "2026-12-10",
       "file": "new_urls_2026-12-10.csv",
       "added": 35,
-      "removed": 25,
+      "removed": 27,
       "sites": {
         "kaplan.co.uk": {
           "added": 2,
@@ -16,7 +16,7 @@
         },
         "cdn.arden.ac.uk": {
           "added": 0,
-          "removed": 6
+          "removed": 8
         },
         "balticapprenticeships.com": {
           "added": 2,
