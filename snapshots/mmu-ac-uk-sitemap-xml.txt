@@ -811,6 +811,7 @@ https://mmu.ac.uk/business-services/talent-recruitment-development/graduate-recr
 https://mmu.ac.uk/business-services/talent-recruitment-development/graduate-recruitment-fund
 https://mmu.ac.uk/business-services/talent-recruitment-development/student-careers-events
 https://mmu.ac.uk/business-services/talent-recruitment-development/student-placements
+https://mmu.ac.uk/business-services/talent-recruitment-development/student-placements/hosting
 https://mmu.ac.uk/business-services/talent-recruitment-development/student-projects-consultancy
 https://mmu.ac.uk/business-services/the-insights-family
 https://mmu.ac.uk/campusfood
@@ -881,6 +882,7 @@ https://mmu.ac.uk/careers/students/student-opportunities/student-ambassador-sche
 https://mmu.ac.uk/careers/students/week-6
 https://mmu.ac.uk/careers/the-work-in-progress-podcast
 https://mmu.ac.uk/centre-enterprise-newsletter
+https://mmu.ac.uk/change-course
 https://mmu.ac.uk/chat-with-us-unibuddy
 https://mmu.ac.uk/chatwithus
 https://mmu.ac.uk/chooselifesciences
@@ -1147,6 +1149,7 @@ https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/future-flares-festival
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/liminal
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/news
+https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/research
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/showcase
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/staff
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/students
@@ -4098,6 +4101,7 @@ https://mmu.ac.uk/mcrmettogether/jenny-fisher
 https://mmu.ac.uk/mcrmettogether/joe-stretch
 https://mmu.ac.uk/mcrmettogether/leanne-rimmer
 https://mmu.ac.uk/mcrmettogether/nicola-bishop
+https://mmu.ac.uk/mental-health-and-wellbeing-strategy-2026-2030
 https://mmu.ac.uk/moodle
 https://mmu.ac.uk/mothertongueothertongue
 https://mmu.ac.uk/mothertongueothertongue/about
