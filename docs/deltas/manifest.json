@@ -3,10 +3,38 @@
     {
       "date": "2026-12-11",
       "file": "new_urls_2026-12-11.csv",
-      "added": 1,
-      "removed": 0,
+      "added": 71,
+      "removed": 2,
       "sites": {
         "barbri.com": {
+          "added": 58,
+          "removed": 0
+        },
+        "qa.com": {
+          "added": 6,
+          "removed": 0
+        },
+        "collegalpractice.com": {
+          "added": 1,
+          "removed": 0
+        },
+        "law.ac.uk": {
+          "added": 1,
+          "removed": 0
+        },
+        "mmu.ac.uk": {
+          "added": 2,
+          "removed": 0
+        },
+        "leepgroup.com": {
+          "added": 1,
+          "removed": 0
+        },
+        "balticapprenticeships.com": {
+          "added": 1,
+          "removed": 2
+        },
+        "bpp.com": {
           "added": 1,
           "removed": 0
         }
@@ -734,7 +762,5 @@
     }
   ],
   "last_checked": "2026-12-11",
-  "last_errors": [
-    "https://firebrand.training/uk/sitemap.xml: could not download https://firebrand.training/uk/sitemap.xml (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>)"
-  ]
+  "last_errors": []
 }
