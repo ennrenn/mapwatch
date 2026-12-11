@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "date": "2026-12-11",
+      "file": "new_urls_2026-12-11.csv",
+      "added": 1,
+      "removed": 0,
+      "sites": {
+        "barbri.com": {
+          "added": 1,
+          "removed": 0
+        }
+      }
+    },
+    {
       "date": "2026-12-10",
       "file": "new_urls_2026-12-10.csv",
       "added": 35,
@@ -721,6 +733,8 @@
       }
     }
   ],
-  "last_checked": "2026-12-10",
-  "last_errors": []
+  "last_checked": "2026-12-11",
+  "last_errors": [
+    "https://firebrand.training/uk/sitemap.xml: could not download https://firebrand.training/uk/sitemap.xml (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>)"
+  ]
 }
