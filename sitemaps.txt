@@ -32,4 +32,10 @@ https://bpp.com/sitemap.xml
 https://firebrand.training/uk/sitemap.xml
 https://lyceum.education/sitemap.xml
 https://estio.co.uk/sitemap.xml
-https://staysharp.global/sitemap.xml
+# https://staysharp.global/sitemap.xml
+https://staysharp.global/sitemap_products_1.xml?from=7517563289833&to=15227643167105
+https://staysharp.global/sitemap_pages_1.xml?from=93645570281&to=701460939137
+https://staysharp.global/sitemap_collections_1.xml?from=400353624297&to=674220343681
+https://staysharp.global/sitemap_blogs_1.xml
+https://staysharp.global/sitemap_articles_1.xml
+https://staysharp.global/sitemap_blogs_1.xml
