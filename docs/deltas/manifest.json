@@ -1,6 +1,26 @@
 {
   "runs": [
     {
+      "date": "2026-12-12",
+      "file": "new_urls_2026-12-12.csv",
+      "added": 5,
+      "removed": 0,
+      "sites": {
+        "kaplan.co.uk": {
+          "added": 1,
+          "removed": 0
+        },
+        "barbri.com": {
+          "added": 3,
+          "removed": 0
+        },
+        "law.ac.uk": {
+          "added": 1,
+          "removed": 0
+        }
+      }
+    },
+    {
       "date": "2026-12-11",
       "file": "new_urls_2026-12-11.csv",
       "added": 75,
@@ -761,7 +781,7 @@
       }
     }
   ],
-  "last_checked": "2026-12-11",
+  "last_checked": "2026-12-12",
   "last_errors": [
     "https://staysharp.global/sitemap.xml: could not download https://staysharp.global/sitemap.xml (HTTP Error 403: Forbidden)"
   ]
