@@ -1,6 +1,38 @@
 {
   "runs": [
     {
+      "date": "2026-12-14",
+      "file": "new_urls_2026-12-14.csv",
+      "added": 12,
+      "removed": 5,
+      "sites": {
+        "qa.com": {
+          "added": 5,
+          "removed": 1
+        },
+        "icslearn.co.uk": {
+          "added": 1,
+          "removed": 0
+        },
+        "barbri.com": {
+          "added": 1,
+          "removed": 0
+        },
+        "mmu.ac.uk": {
+          "added": 2,
+          "removed": 0
+        },
+        "solent.ac.uk": {
+          "added": 2,
+          "removed": 1
+        },
+        "balticapprenticeships.com": {
+          "added": 1,
+          "removed": 3
+        }
+      }
+    },
+    {
       "date": "2026-12-12",
       "file": "new_urls_2026-12-12.csv",
       "added": 128,
