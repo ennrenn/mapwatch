@@ -54,7 +54,6 @@ https://www.barbri.com/barbri-bar-prep-expert-faculty/richard-freer
 https://www.barbri.com/barbri-bar-prep-expert-faculty/roger-schechter
 https://www.barbri.com/barbri-bar-prep-expert-faculty/samuel-p.-jordan
 https://www.barbri.com/barbri-bar-review-faq
-https://www.barbri.com/barbri-labs-intelligent-training-for-the-ai-powered-lawyer
 https://www.barbri.com/contact
 https://www.barbri.com/corporate-social-responsibility
 https://www.barbri.com/course/professional-development/CLE-CPE/2025-irs-enforcement-update-key-areas-of-focus-for-examinati_2025-04-28
@@ -679,6 +678,7 @@ https://www.barbri.com/course/professional-development/cle/aia-contract-document
 https://www.barbri.com/course/professional-development/cle/aidrafted-contracts-enforceability-professional-responsibili_2026-02-24
 https://www.barbri.com/course/professional-development/cle/aidriven-investing-and-use-of-roboadvisers-by-retirement-pla_2026-06-18
 https://www.barbri.com/course/professional-development/cle/aigenerated-esi-in-litigation-preservation-legal-holds-privi_2026-08-13
+https://www.barbri.com/course/professional-development/cle/aipowered-cybersecurity-tools-for-clients-and-counsel-preser_2027-02-10
 https://www.barbri.com/course/professional-development/cle/air-rights-in-commercial-real-estate-project-development-due_2026-11-18
 https://www.barbri.com/course/professional-development/cle/airbnb-and-shortterm-rentals-practical-considerations-for-la_2023-07-18
 https://www.barbri.com/course/professional-development/cle/airbnb-and-shortterm-rentals-practical-considerations-for-la_2026-07-23
@@ -2432,7 +2432,6 @@ https://www.barbri.com/course/professional-development/cle/incorporation-by-refe
 https://www.barbri.com/course/professional-development/cle/incorporation-by-reference-of-terms-and-conditions-notice-ob_2025-07-08
 https://www.barbri.com/course/professional-development/cle/incourt-liability-management-transactions-the-serta-effect-i_2026-09-16
 https://www.barbri.com/course/professional-development/cle/increased-greenwashing-litigation-and-esg-claims-backlash-re_2023-11-07
-https://www.barbri.com/course/professional-development/cle/increased-state-scrutiny-of-pharmacy-benefit-managers-legisl_2026-12-15
 https://www.barbri.com/course/professional-development/cle/incremental-financing-and-syndicated-facilities-borrower-and_2025-04-03
 https://www.barbri.com/course/professional-development/cle/indemnification-recoveries-in-ma-drafting-tax-benefit-offset_2021-09-01
 https://www.barbri.com/course/professional-development/cle/independent-contractor-classification-navigating-the-new-dol_2024-03-20
@@ -2461,6 +2460,7 @@ https://www.barbri.com/course/professional-development/cle/inhouse-counsel-commu
 https://www.barbri.com/course/professional-development/cle/inhouse-counsel-depositions-navigating-complex-legal-and-eth_2023-02-02
 https://www.barbri.com/course/professional-development/cle/inhouse-counsel-depositions-navigating-complex-legal-and-eth_2026-04-02
 https://www.barbri.com/course/professional-development/cle/inhouse-counsel-protecting-legal-privilege-when-working-with_2021-04-22
+https://www.barbri.com/course/professional-development/cle/inhouse-privacy-and-cybersecurity-essentials-evolving-framew_2027-02-24
 https://www.barbri.com/course/professional-development/cle/initial-coin-offerings-sec-and-other-regulatory-guidance-on_2018-11-07
 https://www.barbri.com/course/professional-development/cle/injuries-inflicted-by-minors-navigating-parental-liability-a_2025-04-24
 https://www.barbri.com/course/professional-development/cle/injury-claims-and-workers-comp-for-remote-employees-osha-req_2022-07-06
@@ -2678,7 +2678,6 @@ https://www.barbri.com/course/professional-development/cle/lease-vs-license-shor
 https://www.barbri.com/course/professional-development/cle/leasing-to-a-cannabisrelated-business-banking-permitting-zon_2022-06-07
 https://www.barbri.com/course/professional-development/cle/leasing-to-a-cannabisrelated-business-banking-permitting-zon_2023-06-20
 https://www.barbri.com/course/professional-development/cle/leasing-to-a-cannabisrelated-business-banking-permitting-zon_2026-07-09
-https://www.barbri.com/course/professional-development/cle/legal-ai-in-personal-injury-cases-practical-guidance-nononse_2026-12-15
 https://www.barbri.com/course/professional-development/cle/legal-ethics-cybersecurity-and-data-privacy-navigating-risks_2025-06-25
 https://www.barbri.com/course/professional-development/cle/legal-ethics-for-erisa-and-executive-compensation-counsel_2025-12-15
 https://www.barbri.com/course/professional-development/cle/legal-ethics-for-immigration-counsel-conflicts-confidentiali_2027-02-04
@@ -6513,6 +6512,7 @@ https://www.barbri.com/resources/prepare-to-thrive-at-legal-conferences
 https://www.barbri.com/resources/preparing-for-a-make-up-lsatwhat-you-need-to-know
 https://www.barbri.com/resources/preparing-for-the-bar-exam-customize-your-study-experience
 https://www.barbri.com/resources/preparing-for-the-california-bar-exam-2025
+https://www.barbri.com/resources/professional-responsibility-on-the-nextgen-bar-exam
 https://www.barbri.com/resources/professional-skills-for-lawyers
 https://www.barbri.com/resources/professional-skills-you-didnt-learn-in-law-school-but-need
 https://www.barbri.com/resources/property-quick-tip-the-rule-against-perpetuities
@@ -6959,6 +6959,7 @@ https://www.barbri.com/resources/when-to-read-the-stem-in-lsat-logical-reasoning
 https://www.barbri.com/resources/when-to-skip-a-question-on-the-lsat
 https://www.barbri.com/resources/who-owns-this-a-question-that-can-slow-down-complex-work
 https://www.barbri.com/resources/who-should-retake-the-lsat
+https://www.barbri.com/resources/who-teaches-judgment-now-highlights-from-the-tltf-keynote
 https://www.barbri.com/resources/who-to-ask-for-help-from-in-law-school
 https://www.barbri.com/resources/who-to-ask-for-lors-if-youve-been-out-of-school-for-a-long-time
 https://www.barbri.com/resources/why-ai-makes-good-lawyers-more-valuable
