@@ -1,6 +1,22 @@
 {
   "runs": [
     {
+      "date": "2026-12-15",
+      "file": "new_urls_2026-12-15.csv",
+      "added": 8,
+      "removed": 0,
+      "sites": {
+        "kaplan.co.uk": {
+          "added": 2,
+          "removed": 0
+        },
+        "barbri.com": {
+          "added": 6,
+          "removed": 0
+        }
+      }
+    },
+    {
       "date": "2026-12-14",
       "file": "new_urls_2026-12-14.csv",
       "added": 15,
@@ -821,6 +837,6 @@
       }
     }
   ],
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-15",
   "last_errors": []
 }
