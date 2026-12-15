@@ -3,7 +3,7 @@
     {
       "date": "2026-12-15",
       "file": "new_urls_2026-12-15.csv",
-      "added": 8,
+      "added": 9,
       "removed": 0,
       "sites": {
         "kaplan.co.uk": {
@@ -12,6 +12,10 @@
         },
         "barbri.com": {
           "added": 6,
+          "removed": 0
+        },
+        "law.ac.uk": {
+          "added": 1,
           "removed": 0
         }
       }
