@@ -1643,6 +1643,7 @@ https://www.qa.com/course-catalogue/courses/mastering-your-strategic-thinking-sk
 https://www.qa.com/course-catalogue/courses/mathematics-for-data-science-qamfds/
 https://www.qa.com/course-catalogue/courses/microsoft-365-administrator-ms102/
 https://www.qa.com/course-catalogue/courses/microsoft-365-copilot-and-excel-data-analysis-qa365copexd/
+https://www.qa.com/course-catalogue/courses/microsoft-365-copilot-champions-teach-back-qacopchtb/
 https://www.qa.com/course-catalogue/courses/microsoft-365-copilot-chat-reducing-digital-debt-webinars-qacopcddweb/
 https://www.qa.com/course-catalogue/courses/microsoft-365-copilot-early-adopter-workshop-qacopeaws/
 https://www.qa.com/course-catalogue/courses/microsoft-365-copilot-for-sales-and-marketing-qadmcpsma/
