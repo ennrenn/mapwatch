@@ -3,8 +3,8 @@
     {
       "date": "2026-12-16",
       "file": "new_urls_2026-12-16.csv",
-      "added": 14,
-      "removed": 11,
+      "added": 18,
+      "removed": 14,
       "sites": {
         "barbri.com": {
           "added": 5,
@@ -39,8 +39,8 @@
           "removed": 0
         },
         "mmu.ac.uk": {
-          "added": 0,
-          "removed": 1
+          "added": 4,
+          "removed": 4
         }
       }
     },

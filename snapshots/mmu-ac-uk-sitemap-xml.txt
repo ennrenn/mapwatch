@@ -733,6 +733,7 @@ https://mmu.ac.uk/alumni/volunteering/opportunities
 https://mmu.ac.uk/alumni/volunteering/register
 https://mmu.ac.uk/alumni/volunteering/register-to-volunteer/thanks
 https://mmu.ac.uk/apply-online-unavailable
+https://mmu.ac.uk/apply-undergraduate-course
 https://mmu.ac.uk/apprentices-careers-information-hub
 https://mmu.ac.uk/apprenticeships/programme-overviews
 https://mmu.ac.uk/archive/study/international/study-abroad/offer-holders/tips-and-advice
@@ -2873,7 +2874,6 @@ https://mmu.ac.uk/individual-profile/dr-benedicte-brahic
 https://mmu.ac.uk/individual-profile/dr-bradley-cain
 https://mmu.ac.uk/individual-profile/dr-cesare-di-feliciantonio
 https://mmu.ac.uk/individual-profile/dr-chris-field
-https://mmu.ac.uk/individual-profile/dr-chris-mackintosh
 https://mmu.ac.uk/individual-profile/dr-chris-ribchester
 https://mmu.ac.uk/individual-profile/dr-christian-klesse
 https://mmu.ac.uk/individual-profile/dr-chuan-teong-toh
@@ -3122,7 +3122,6 @@ https://mmu.ac.uk/individual-profile/jaiden
 https://mmu.ac.uk/individual-profile/jake-cooke
 https://mmu.ac.uk/individual-profile/jake-harding-hehim-maua-msci-pgce
 https://mmu.ac.uk/individual-profile/jamaal-haji
-https://mmu.ac.uk/individual-profile/james
 https://mmu.ac.uk/individual-profile/james-aitchison
 https://mmu.ac.uk/individual-profile/james-grainger
 https://mmu.ac.uk/individual-profile/james-grainger-0
@@ -3243,7 +3242,6 @@ https://mmu.ac.uk/individual-profile/laura
 https://mmu.ac.uk/individual-profile/laura-deveney
 https://mmu.ac.uk/individual-profile/laura-sharma
 https://mmu.ac.uk/individual-profile/lauren
-https://mmu.ac.uk/individual-profile/lauren-butler
 https://mmu.ac.uk/individual-profile/lauren-corless
 https://mmu.ac.uk/individual-profile/lauren-dineen
 https://mmu.ac.uk/individual-profile/leah-gwendolyn
@@ -4888,6 +4886,8 @@ https://mmu.ac.uk/student-life/your-year-ahead/postgraduate
 https://mmu.ac.uk/student-life/your-year-ahead/second-year
 https://mmu.ac.uk/study
 https://mmu.ac.uk/study-an-mba
+https://mmu.ac.uk/study-an-mba/application
+https://mmu.ac.uk/study-an-mba/application/thanks
 https://mmu.ac.uk/study-an-mba/events
 https://mmu.ac.uk/study-an-mba/events/thanks
 https://mmu.ac.uk/study-an-mba/hybrid
@@ -5951,6 +5951,7 @@ https://mmu.ac.uk/subject/undergraduate/ug-economics
 https://mmu.ac.uk/subject/undergraduate/ug-english-film-studies-and-creative-writing
 https://mmu.ac.uk/subject/undergraduate/ug-nursing
 https://mmu.ac.uk/subject/undergraduate/ug-sociology
+https://mmu.ac.uk/subject/undergraduate/ug-sport
 https://mmu.ac.uk/summershows2021
 https://mmu.ac.uk/sustainability
 https://mmu.ac.uk/sustainability-fund-privacy-notice
