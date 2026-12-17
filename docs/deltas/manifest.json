@@ -3,8 +3,8 @@
     {
       "date": "2026-12-17",
       "file": "new_urls_2026-12-17.csv",
-      "added": 5,
-      "removed": 0,
+      "added": 6,
+      "removed": 2,
       "sites": {
         "barbri.com": {
           "added": 1,
@@ -17,6 +17,10 @@
         "kaplan.co.uk": {
           "added": 2,
           "removed": 0
+        },
+        "balticapprenticeships.com": {
+          "added": 1,
+          "removed": 2
         }
       }
     },
