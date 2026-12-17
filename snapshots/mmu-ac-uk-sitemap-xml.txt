@@ -1393,6 +1393,7 @@ https://mmu.ac.uk/drupal_dev/template-main-page
 https://mmu.ac.uk/drupal_dev/template-main-page/template-sub-page
 https://mmu.ac.uk/drupal_dev/test
 https://mmu.ac.uk/drupal_dev/test-degree-apprenticeship-clusters-page
+https://mmu.ac.uk/drupal_dev/test-marketo-international-college-contact-us-form-december-2026
 https://mmu.ac.uk/drupal_dev/think-manchester-met
 https://mmu.ac.uk/drupal_dev/utm-testing
 https://mmu.ac.uk/drupal_dev/visit-day/subpage
@@ -4425,7 +4426,7 @@ https://mmu.ac.uk/research/groups/surface-engineering
 https://mmu.ac.uk/research/groups/sustainability-legal-geographies-lived-environment
 https://mmu.ac.uk/research/groups/sylvia-pankhurst-gender-diversity
 https://mmu.ac.uk/research/groups/sylvia-pankhurst-gender-diversity/growl
-https://mmu.ac.uk/research/groups/the-justice-project-sites-of-resistance
+https://mmu.ac.uk/research/groups/the-justice-project
 https://mmu.ac.uk/research/groups/transformative-sustainable-futures
 https://mmu.ac.uk/research/groups/transforming-places
 https://mmu.ac.uk/research/groups/urban-environments/w2rin
@@ -5448,6 +5449,7 @@ https://mmu.ac.uk/study/open-days/undergraduate-guide-jun
 https://mmu.ac.uk/study/open-days/undergraduate-open-day-guides
 https://mmu.ac.uk/study/open-days/undergraduate-open-days-faqs
 https://mmu.ac.uk/study/open-days/undergraduate/applicant-visit-days
+https://mmu.ac.uk/study/open-days/undergraduate/applicant-visit-days-offer-holders
 https://mmu.ac.uk/study/open-days/undergraduate/applicant-visit-days/accommodation
 https://mmu.ac.uk/study/open-days/undergraduate/applicant-visit-days/booking
 https://mmu.ac.uk/study/open-days/undergraduate/applicant-visit-days/faqs
