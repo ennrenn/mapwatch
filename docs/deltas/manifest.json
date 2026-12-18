@@ -3,8 +3,8 @@
     {
       "date": "2026-12-18",
       "file": "new_urls_2026-12-18.csv",
-      "added": 4,
-      "removed": 0,
+      "added": 13,
+      "removed": 2,
       "sites": {
         "cdn.arden.ac.uk": {
           "added": 1,
@@ -15,12 +15,24 @@
           "removed": 0
         },
         "eagle-education.co.uk": {
-          "added": 1,
-          "removed": 0
+          "added": 3,
+          "removed": 1
         },
         "bpp.com": {
           "added": 1,
           "removed": 0
+        },
+        "solent.ac.uk": {
+          "added": 1,
+          "removed": 0
+        },
+        "leepgroup.com": {
+          "added": 1,
+          "removed": 0
+        },
+        "balticapprenticeships.com": {
+          "added": 5,
+          "removed": 1
         }
       }
     },
