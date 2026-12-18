@@ -3,8 +3,8 @@
     {
       "date": "2026-12-18",
       "file": "new_urls_2026-12-18.csv",
-      "added": 13,
-      "removed": 2,
+      "added": 17,
+      "removed": 4,
       "sites": {
         "cdn.arden.ac.uk": {
           "added": 1,
@@ -33,6 +33,14 @@
         "balticapprenticeships.com": {
           "added": 5,
           "removed": 1
+        },
+        "mmu.ac.uk": {
+          "added": 3,
+          "removed": 2
+        },
+        "staysharp.global": {
+          "added": 1,
+          "removed": 0
         }
       }
     },
