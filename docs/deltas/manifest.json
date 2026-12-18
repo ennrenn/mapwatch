@@ -3,10 +3,22 @@
     {
       "date": "2026-12-18",
       "file": "new_urls_2026-12-18.csv",
-      "added": 1,
+      "added": 4,
       "removed": 0,
       "sites": {
         "cdn.arden.ac.uk": {
+          "added": 1,
+          "removed": 0
+        },
+        "qa.com": {
+          "added": 1,
+          "removed": 0
+        },
+        "eagle-education.co.uk": {
+          "added": 1,
+          "removed": 0
+        },
+        "bpp.com": {
           "added": 1,
           "removed": 0
         }
@@ -974,7 +986,5 @@
     }
   ],
   "last_checked": "2026-12-18",
-  "last_errors": [
-    "https://www.icca.ac.uk/sitemap_index.xml: could not download https://www.icca.ac.uk/sitemap_index.xml (HTTP Error 403: Forbidden)"
-  ]
+  "last_errors": []
 }
