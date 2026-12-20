@@ -1030,7 +1030,5 @@
     }
   ],
   "last_checked": "2026-12-20",
-  "last_errors": [
-    "https://www.icca.ac.uk/sitemap_index.xml: could not download https://www.icca.ac.uk/sitemap_index.xml (HTTP Error 403: Forbidden)"
-  ]
+  "last_errors": []
 }
