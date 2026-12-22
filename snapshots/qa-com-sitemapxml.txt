@@ -1107,6 +1107,7 @@ https://www.qa.com/course-catalogue/courses/cloud-sparks-writing-effective-promp
 https://www.qa.com/course-catalogue/courses/cmi-level-5-in-consultancy-cmil5c/
 https://www.qa.com/course-catalogue/courses/cmmc-foundations-qacmmcf/
 https://www.qa.com/course-catalogue/courses/coaching-for-results-mpdcfr/
+https://www.qa.com/course-catalogue/courses/cohesity-netbackup-administration-tpver_nb-a/
 https://www.qa.com/course-catalogue/courses/commercial-awareness-for-project-management-qacapfm/
 https://www.qa.com/course-catalogue/courses/communicating-for-impact-mpdce/
 https://www.qa.com/course-catalogue/courses/comptia-ai-agent-essentials-comaiae/
@@ -2037,6 +2038,7 @@ https://www.qa.com/course-catalogue/courses/using-racf-with-cics-tpracs/
 https://www.qa.com/course-catalogue/courses/using-vendor-invoice-management-for-sap-solutions-invoice-automation-tp73416/
 https://www.qa.com/course-catalogue/courses/using-zos-assembler-tpas/
 https://www.qa.com/course-catalogue/courses/value-stream-management-foundation-doivsmf/
+https://www.qa.com/course-catalogue/courses/veritas-netbackup-advanced-administration-tpver_nb-aa/
 https://www.qa.com/course-catalogue/courses/vertex-ai-agent-builder-gcpvaiab/
 https://www.qa.com/course-catalogue/courses/vmware-aria-automation-install-configure-manage-v817-vmaaicm817/
 https://www.qa.com/course-catalogue/courses/vmware-aria-operations-install-configure-manage-v817-vmaolicm817/
