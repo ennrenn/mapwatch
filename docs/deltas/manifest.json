@@ -3,16 +3,24 @@
     {
       "date": "2026-12-23",
       "file": "new_urls_2026-12-23.csv",
-      "added": 8,
-      "removed": 4,
+      "added": 11,
+      "removed": 59,
       "sites": {
         "kaplan.co.uk": {
           "added": 1,
           "removed": 2
         },
         "barbri.com": {
-          "added": 7,
-          "removed": 2
+          "added": 8,
+          "removed": 57
+        },
+        "corndel.com": {
+          "added": 1,
+          "removed": 0
+        },
+        "balticapprenticeships.com": {
+          "added": 1,
+          "removed": 0
         }
       }
     },
