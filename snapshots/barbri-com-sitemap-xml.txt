@@ -4692,6 +4692,7 @@ https://www.barbri.com/course/professional-development/cpe/aicpas-statements-on-
 https://www.barbri.com/course/professional-development/cpe/allocating-and-apportioning-foreign-tax-credit-expenses_2025-05-08
 https://www.barbri.com/course/professional-development/cpe/allocating-capital-gains-to-distributable-net-income-in-esta_2026-01-29
 https://www.barbri.com/course/professional-development/cpe/alternative-apportionment-requesting-relief-from-unfair-allo_2023-11-08
+https://www.barbri.com/course/professional-development/cpe/alternative-minimum-tax-under-obbba-identifying-atrisk-clien_2027-02-24
 https://www.barbri.com/course/professional-development/cpe/analyzing-1040s-for-financial-planning-opportunities_2025-08-14
 https://www.barbri.com/course/professional-development/cpe/appealing-property-tax-assessments-fair-market-value-common_2023-06-13
 https://www.barbri.com/course/professional-development/cpe/applying-for-taxexempt-status-completing-forms-1023-and-1023_2024-11-19
@@ -5400,6 +5401,7 @@ https://www.barbri.com/course/professional-development/cpe/tax-treatment-of-airp
 https://www.barbri.com/course/professional-development/cpe/tax-treatment-of-business-aircraft-obbba-100-bonus-depreciat_2026-07-08
 https://www.barbri.com/course/professional-development/cpe/tax-treatment-of-exempt-organization-real-estate-income-calc_2026-01-26
 https://www.barbri.com/course/professional-development/cpe/tax-treatment-of-real-estate-dealers-investors-and-professio_2023-02-01
+https://www.barbri.com/course/professional-development/cpe/tax-treatment-of-vehicles-in-partnerships-c-corporations-and_2027-02-23
 https://www.barbri.com/course/professional-development/cpe/taxable-partnership-distributions_2026-08-21
 https://www.barbri.com/course/professional-development/cpe/taxation-of-digital-assets-new-form-1099da-final-regulations_2024-09-06
 https://www.barbri.com/course/professional-development/cpe/taxation-of-equity-based-arrangements-for-llcs-capital-and-p_2024-11-19
@@ -6505,6 +6507,7 @@ https://www.barbri.com/resources/on-the-job-hunt-how-to-pick-a-state-bar-exam-al
 https://www.barbri.com/resources/one-of-the-most-encouraging-trends-i-m-seeing-in-law-firms-is-about-management
 https://www.barbri.com/resources/opportunities-in-tech-and-fintech-law-for-uae-lawyers
 https://www.barbri.com/resources/order-of-completion-of-nevada-plan-components
+https://www.barbri.com/resources/our-first-session-tackles-ai-fluency-for-legal-teams
 https://www.barbri.com/resources/outsmart-the-mpre-remedying-false-statements-to-the-tribunal-under-rule-33-a3
 https://www.barbri.com/resources/outsmarting-the-mpre-understanding-confidentiality-under-rule-16
 https://www.barbri.com/resources/overcoming-law-student-imposter-syndrome
