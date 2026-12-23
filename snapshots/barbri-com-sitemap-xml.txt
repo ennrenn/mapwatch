@@ -135,6 +135,7 @@ https://www.barbri.com/course/professional-development/cle-cpe/corporate-transpa
 https://www.barbri.com/course/professional-development/cle-cpe/corporate-transparency-act-compliance-for-taxexempt-organiza_2024-11-19
 https://www.barbri.com/course/professional-development/cle-cpe/cost-segregation-methods-for-tax-professionals-property-owne_2024-11-21
 https://www.barbri.com/course/professional-development/cle-cpe/critical-tax-considerations-for-installment-sale-transaction_2024-03-27
+https://www.barbri.com/course/professional-development/cle-cpe/critical-tax-considerations-for-installment-sale-transaction_2027-03-04
 https://www.barbri.com/course/professional-development/cle-cpe/critical-tax-considerations-for-ma-transactions-nol-limitati_2021-05-18
 https://www.barbri.com/course/professional-development/cle-cpe/critical-tax-considerations-for-negotiating-structuring-and_2027-01-13
 https://www.barbri.com/course/professional-development/cle-cpe/critical-us-federal-and-state-tax-considerations-for-digital_2024-04-11
@@ -227,6 +228,7 @@ https://www.barbri.com/course/professional-development/cle-cpe/handling-cannabis
 https://www.barbri.com/course/professional-development/cle-cpe/handling-irs-tax-exempt-organization-examinations-investigat_2026-09-10
 https://www.barbri.com/course/professional-development/cle-cpe/hedge-fund-tax-planning-and-compliance-fund-structures-secti_2026-07-07
 https://www.barbri.com/course/professional-development/cle-cpe/high-income-nonfilers-voluntary-disclosures-and-irs-collecti_2020-10-22
+https://www.barbri.com/course/professional-development/cle-cpe/ic-disc-vs-fddei-tax-incentives-eligibility-and-filing-requi_2027-03-16
 https://www.barbri.com/course/professional-development/cle-cpe/ic-disc-vs-fdii-tax-incentives-structuring-and-planning-tech_2025-03-21
 https://www.barbri.com/course/professional-development/cle-cpe/icdisc-tax-law-challenges-structuring-and-planning-technique_2023-07-27
 https://www.barbri.com/course/professional-development/cle-cpe/icdisc-vs-fdii-tax-incentives-determining-when-a-taxpayer-ca_2023-05-25
@@ -823,7 +825,7 @@ https://www.barbri.com/course/professional-development/cle/avoiding-nonqualified
 https://www.barbri.com/course/professional-development/cle/avoiding-nonqualified-plan-traps-key-considerations-for-eris_2026-03-17
 https://www.barbri.com/course/professional-development/cle/avoiding-objections-to-privilege-logs-amended-rule-26f3d-cri_2025-11-12
 https://www.barbri.com/course/professional-development/cle/avoiding-pitfalls-in-energy-project-construction-epc-contrac_2024-05-23
-https://www.barbri.com/course/professional-development/cle/avoiding-pitfalls-in-energy-project-construction-epc-contrac_2025-06-26
+https://www.barbri.com/course/professional-development/cle/avoiding-pitfalls-in-energy-project-construction-epc-contrac_2027-02-25
 https://www.barbri.com/course/professional-development/cle/avoiding-retaliation-claims-by-current-employees-after-inter_2020-01-07
 https://www.barbri.com/course/professional-development/cle/avoiding-successor-liability-for-energy-asset-purchases-nego_2020-10-07
 https://www.barbri.com/course/professional-development/cle/avoiding-the-accidental-franchise-best-practices-for-structu_2025-02-21
@@ -1720,6 +1722,7 @@ https://www.barbri.com/course/professional-development/cle/drafting-joint-defens
 https://www.barbri.com/course/professional-development/cle/drafting-joint-venture-agreements-deal-rationale-partner-fit_2025-09-04
 https://www.barbri.com/course/professional-development/cle/drafting-legal-opinions-for-article-9-security-interests-nav_2024-12-05
 https://www.barbri.com/course/professional-development/cle/drafting-liquidated-damages-provisions-in-construction-contr_2024-01-17
+https://www.barbri.com/course/professional-development/cle/drafting-liquidated-damages-provisions-in-construction-contr_2027-03-09
 https://www.barbri.com/course/professional-development/cle/drafting-litigation-optout-provisions-in-commercial-contract_2021-12-08
 https://www.barbri.com/course/professional-development/cle/drafting-ma-transition-services-agreements-strategies-to-max_2018-10-02
 https://www.barbri.com/course/professional-development/cle/drafting-nondisclosure-agreements-with-time-limitations-redu_2022-11-22
@@ -3486,6 +3489,7 @@ https://www.barbri.com/course/professional-development/cle/persuasion-principles
 https://www.barbri.com/course/professional-development/cle/persuasion-principles-for-trial-lawyers-techniques-and-strat_2026-09-30
 https://www.barbri.com/course/professional-development/cle/pfas-2025-update-regulatory-and-scientific-developments-incr_2025-07-22
 https://www.barbri.com/course/professional-development/cle/pfas-contamination-federal-and-state-regulatory-update-scien_2024-11-05
+https://www.barbri.com/course/professional-development/cle/pfas-contamination-responding-to-federal-and-state-investiga_2027-02-23
 https://www.barbri.com/course/professional-development/cle/pfas-in-cosmetics-state-bans-supply-chain-proof-and-labeling_2026-03-17
 https://www.barbri.com/course/professional-development/cle/pfas-in-drinking-water-epa-landmark-final-rule-establishing_2024-08-06
 https://www.barbri.com/course/professional-development/cle/pfas-in-wastewater-and-epa-proposed-rules-revising-effluent_2025-03-04
@@ -4684,6 +4688,7 @@ https://www.barbri.com/course/professional-development/cpe/aicpa-peer-review-pro
 https://www.barbri.com/course/professional-development/cpe/aicpa-peer-review-program-overcoming-common-deficiencies_2026-10-22
 https://www.barbri.com/course/professional-development/cpe/aicpas-new-statements-on-standards-for-tax-services-assessin_2024-05-20
 https://www.barbri.com/course/professional-development/cpe/aicpas-quality-management-standards-maintaining-and-monitori_2026-07-27
+https://www.barbri.com/course/professional-development/cpe/aicpas-statements-on-standards-for-tax-services-assessing-ta_2027-02-25
 https://www.barbri.com/course/professional-development/cpe/allocating-and-apportioning-foreign-tax-credit-expenses_2025-05-08
 https://www.barbri.com/course/professional-development/cpe/allocating-capital-gains-to-distributable-net-income-in-esta_2026-01-29
 https://www.barbri.com/course/professional-development/cpe/alternative-apportionment-requesting-relief-from-unfair-allo_2023-11-08
@@ -5038,7 +5043,7 @@ https://www.barbri.com/course/professional-development/cpe/making-the-shift-from
 https://www.barbri.com/course/professional-development/cpe/malta-retirement-plans-irs-proposed-regulations-penalties-an_2023-10-03
 https://www.barbri.com/course/professional-development/cpe/managing-assets-in-qualified-retirement-plans-maximizing-con_2025-11-03
 https://www.barbri.com/course/professional-development/cpe/mandatory-unitary-combined-reporting-navigating-conflicting_2024-07-15
-https://www.barbri.com/course/professional-development/cpe/marketbased-sourcing-and-multistate-apportionment-of-revenue_2025-04-17
+https://www.barbri.com/course/professional-development/cpe/marketbased-sourcing-and-multistate-apportionment-of-revenue_2027-02-25
 https://www.barbri.com/course/professional-development/cpe/marketplace-facilitator-sales-tax-collection-reporting-and-l_2025-02-06
 https://www.barbri.com/course/professional-development/cpe/mastering-form-5472-filing-requirements-for-foreign-individu_2025-08-04
 https://www.barbri.com/course/professional-development/cpe/mastering-form-5500-schedule-h-avoiding-audit-triggers_2022-05-17
