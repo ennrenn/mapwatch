@@ -1,6 +1,22 @@
 {
   "runs": [
     {
+      "date": "2026-12-24",
+      "file": "new_urls_2026-12-24.csv",
+      "added": 2,
+      "removed": 0,
+      "sites": {
+        "kaplan.co.uk": {
+          "added": 1,
+          "removed": 0
+        },
+        "law.ac.uk": {
+          "added": 1,
+          "removed": 0
+        }
+      }
+    },
+    {
       "date": "2026-12-23",
       "file": "new_urls_2026-12-23.csv",
       "added": 18,
@@ -1145,6 +1161,6 @@
       }
     }
   ],
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "last_errors": []
 }
