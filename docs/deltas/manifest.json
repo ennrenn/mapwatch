@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "date": "2026-12-29",
+      "file": "new_urls_2026-12-29.csv",
+      "added": 1,
+      "removed": 0,
+      "sites": {
+        "kaplan.co.uk": {
+          "added": 1,
+          "removed": 0
+        }
+      }
+    },
+    {
       "date": "2026-12-24",
       "file": "new_urls_2026-12-24.csv",
       "added": 2,
@@ -1161,6 +1173,6 @@
       }
     }
   ],
-  "last_checked": "2026-12-28",
+  "last_checked": "2026-12-29",
   "last_errors": []
 }
