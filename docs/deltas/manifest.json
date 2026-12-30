@@ -1,6 +1,26 @@
 {
   "runs": [
     {
+      "date": "2026-12-30",
+      "file": "new_urls_2026-12-30.csv",
+      "added": 4,
+      "removed": 0,
+      "sites": {
+        "corndel.com": {
+          "added": 1,
+          "removed": 0
+        },
+        "kaplan.co.uk": {
+          "added": 2,
+          "removed": 0
+        },
+        "law.ac.uk": {
+          "added": 1,
+          "removed": 0
+        }
+      }
+    },
+    {
       "date": "2026-12-29",
       "file": "new_urls_2026-12-29.csv",
       "added": 1,
@@ -1173,6 +1193,6 @@
       }
     }
   ],
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-30",
   "last_errors": []
 }
