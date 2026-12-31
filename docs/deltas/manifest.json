@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "date": "2026-12-31",
+      "file": "new_urls_2026-12-31.csv",
+      "added": 1,
+      "removed": 0,
+      "sites": {
+        "barbri.com": {
+          "added": 1,
+          "removed": 0
+        }
+      }
+    },
+    {
       "date": "2026-12-30",
       "file": "new_urls_2026-12-30.csv",
       "added": 4,
