@@ -1,6 +1,22 @@
 {
   "runs": [
     {
+      "date": "2027-01-01",
+      "file": "new_urls_2027-01-01.csv",
+      "added": 1,
+      "removed": 5,
+      "sites": {
+        "barbri.com": {
+          "added": 1,
+          "removed": 0
+        },
+        "bpp.com": {
+          "added": 0,
+          "removed": 5
+        }
+      }
+    },
+    {
       "date": "2026-12-31",
       "file": "new_urls_2026-12-31.csv",
       "added": 1,
@@ -1205,6 +1221,12 @@
       }
     }
   ],
-  "last_checked": "2026-12-31",
-  "last_errors": []
+  "last_checked": "2027-01-01",
+  "last_errors": [
+    "https://staysharp.global/sitemap_products_1.xml?from=7517563289833&to=15227643167105: could not download https://staysharp.global/sitemap_products_1.xml?from=7517563289833&to=15227643167105 (HTTP Error 403: Forbidden)",
+    "https://staysharp.global/sitemap_pages_1.xml?from=93645570281&to=701460939137: could not download https://staysharp.global/sitemap_pages_1.xml?from=93645570281&to=701460939137 (HTTP Error 403: Forbidden)",
+    "https://staysharp.global/sitemap_collections_1.xml?from=400353624297&to=674220343681: could not download https://staysharp.global/sitemap_collections_1.xml?from=400353624297&to=674220343681 (HTTP Error 403: Forbidden)",
+    "https://staysharp.global/sitemap_blogs_1.xml: could not download https://staysharp.global/sitemap_blogs_1.xml (HTTP Error 403: Forbidden)",
+    "https://staysharp.global/sitemap_articles_1.xml: could not download https://staysharp.global/sitemap_articles_1.xml (HTTP Error 403: Forbidden)"
+  ]
 }
